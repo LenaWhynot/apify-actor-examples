@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    {
+      "url": "https://apify.com/contact"
+    }
+  ],
+  "maxPagesPerWebsite": 1,
+  "requestTimeoutSecs": 15
+}

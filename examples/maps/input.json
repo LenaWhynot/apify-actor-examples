@@ -1,0 +1,16 @@
+{
+  "places": [
+    {
+      "title": "Apify",
+      "website": "https://apify.com/contact",
+      "categoryName": "Software company",
+      "totalScore": 4.5
+    },
+    {
+      "title": "Example listing without a website",
+      "placeId": "sample-2"
+    }
+  ],
+  "maxPagesPerWebsite": 1,
+  "requestTimeoutSecs": 15
+}

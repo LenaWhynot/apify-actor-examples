@@ -1,0 +1,82 @@
+{
+  "videoId": "DemoVid0001",
+  "threads": [
+    {
+      "snippet": {
+        "channelId": "UCAAAAAAAAAAAAAAAAAAAAAA",
+        "videoId": "DemoVid0001",
+        "topLevelComment": {
+          "id": "DemoThread02",
+          "snippet": {
+            "textDisplay": "What is the next step?",
+            "authorChannelId": {
+              "value": "UCBBBBBBBBBBBBBBBBBBBBBB"
+            }
+          }
+        },
+        "totalReplyCount": 1
+      },
+      "replies": {
+        "comments": [
+          {
+            "id": "DemoThread02.0",
+            "snippet": {
+              "authorChannelId": {
+                "value": "UCAAAAAAAAAAAAAAAAAAAAAA"
+              },
+              "parentId": "DemoThread02"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "snippet": {
+        "channelId": "UCAAAAAAAAAAAAAAAAAAAAAA",
+        "videoId": "DemoVid0001",
+        "topLevelComment": {
+          "id": "DemoThread11",
+          "snippet": {
+            "textDisplay": "What is the next step?",
+            "authorChannelId": {
+              "value": "UCBBBBBBBBBBBBBBBBBBBBBB"
+            }
+          }
+        },
+        "totalReplyCount": 0
+      },
+      "replies": {
+        "comments": []
+      }
+    },
+    {
+      "snippet": {
+        "channelId": "UCAAAAAAAAAAAAAAAAAAAAAA",
+        "videoId": "DemoVid0001",
+        "topLevelComment": {
+          "id": "DemoThread21",
+          "snippet": {
+            "textDisplay": "What is the next step?",
+            "authorChannelId": {
+              "value": "UCBBBBBBBBBBBBBBBBBBBBBB"
+            }
+          }
+        },
+        "totalReplyCount": 2
+      },
+      "replies": {
+        "comments": [
+          {
+            "id": "DemoThread21.0",
+            "snippet": {
+              "authorChannelId": {
+                "value": "UCBBBBBBBBBBBBBBBBBBBBBB"
+              },
+              "parentId": "DemoThread21"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

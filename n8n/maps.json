@@ -1,0 +1,56 @@
+{
+  "name": "Google Maps Contact Enrichment: Emails & Social Links",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "c54ac2b2-85cd-44d6-910d-47e66d47de85",
+      "name": "Manual start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/actors/wwhynot~google-maps-contact-enrichment/run-sync-get-dataset-items?maxTotalChargeUsd=0.04&timeout=120",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"places\": [{\"title\": \"Apify\", \"website\": \"https://apify.com/contact\", \"categoryName\": \"Software company\", \"totalScore\": 4.5}, {\"title\": \"Example listing without a website\", \"placeId\": \"sample-2\"}], \"maxPagesPerWebsite\": 1, \"requestTimeoutSecs\": 15}",
+        "options": {
+          "timeout": 150000
+        }
+      },
+      "id": "81757100-d86a-4fa8-9e5b-6fa4706b3c36",
+      "name": "Run maps",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        0
+      ],
+      "retryOnFail": false
+    }
+  ],
+  "connections": {
+    "Manual start": {
+      "main": [
+        [
+          {
+            "node": "Run maps",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

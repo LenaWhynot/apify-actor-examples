@@ -1,0 +1,56 @@
+{
+  "name": "Job Change Monitor for Greenhouse, Lever & Ashby",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "893e4efb-4c3b-45a3-b7c7-981053bc4b4b",
+      "name": "Manual start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/actors/wwhynot~career-site-jobs-monitor/run-sync-get-dataset-items?maxTotalChargeUsd=1.26&timeout=120",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"boards\": [{\"provider\": \"ashby\", \"board\": \"ashby\"}]}",
+        "options": {
+          "timeout": 150000
+        }
+      },
+      "id": "4e0901d9-e7f7-4566-8ae4-b0bb2d183f96",
+      "name": "Run jobs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        0
+      ],
+      "retryOnFail": false
+    }
+  ],
+  "connections": {
+    "Manual start": {
+      "main": [
+        [
+          {
+            "node": "Run jobs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Website Email Extractor & Contact Scraper",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "bc7dff41-4100-4cac-9531-93ef3ae0a8ad",
+      "name": "Manual start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/actors/wwhynot~public-website-contacts/run-sync-get-dataset-items?maxTotalChargeUsd=0.03&timeout=120",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"startUrls\": [{\"url\": \"https://apify.com/contact\"}], \"maxPagesPerWebsite\": 1, \"requestTimeoutSecs\": 15}",
+        "options": {
+          "timeout": 150000
+        }
+      },
+      "id": "3b101d6b-2373-4dca-84b7-904fdee8f824",
+      "name": "Run contacts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        0
+      ],
+      "retryOnFail": false
+    }
+  ],
+  "connections": {
+    "Manual start": {
+      "main": [
+        [
+          {
+            "node": "Run contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

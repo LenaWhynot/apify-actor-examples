@@ -1,0 +1,8 @@
+{
+  "boards": [
+    {
+      "provider": "ashby",
+      "board": "ashby"
+    }
+  ]
+}

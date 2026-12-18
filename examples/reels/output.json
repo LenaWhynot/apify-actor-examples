@@ -1,0 +1,33 @@
+[
+  {
+    "clipId": "69df2ad171ee9aad3bccfef28616cd3a3d5a67f5d8a32bd9b9d993c990a133a0",
+    "cue": 1,
+    "startMs": 0,
+    "originalEndMs": 2100,
+    "text": "A clean start.",
+    "issues": [
+      "trimmed"
+    ],
+    "endMs": 1900
+  },
+  {
+    "clipId": "69df2ad171ee9aad3bccfef28616cd3a3d5a67f5d8a32bd9b9d993c990a133a0",
+    "cue": 2,
+    "startMs": 1900,
+    "originalEndMs": 4200,
+    "text": "This line begins early.",
+    "issues": [
+      "overlap"
+    ],
+    "endMs": 4200
+  },
+  {
+    "clipId": "69df2ad171ee9aad3bccfef28616cd3a3d5a67f5d8a32bd9b9d993c990a133a0",
+    "cue": 3,
+    "startMs": 4300,
+    "originalEndMs": 6000,
+    "text": "Ready for review.",
+    "issues": [],
+    "endMs": 6000
+  }
+]

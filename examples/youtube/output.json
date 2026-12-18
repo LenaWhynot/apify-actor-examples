@@ -1,0 +1,26 @@
+[
+  {
+    "commentUrl": "https://www.youtube.com/watch?v=DemoVid0001&lc=DemoThread02",
+    "isQuestion": true,
+    "status": "answered",
+    "expectedReplies": 1,
+    "observedReplies": 1,
+    "ownerReplies": 1
+  },
+  {
+    "commentUrl": "https://www.youtube.com/watch?v=DemoVid0001&lc=DemoThread11",
+    "isQuestion": true,
+    "status": "unanswered",
+    "expectedReplies": 0,
+    "observedReplies": 0,
+    "ownerReplies": 0
+  },
+  {
+    "commentUrl": "https://www.youtube.com/watch?v=DemoVid0001&lc=DemoThread21",
+    "isQuestion": true,
+    "status": "incomplete",
+    "expectedReplies": 2,
+    "observedReplies": 1,
+    "ownerReplies": 0
+  }
+]

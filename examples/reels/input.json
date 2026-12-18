@@ -1,0 +1,19 @@
+{
+  "segments": [
+    {
+      "startMs": 0,
+      "endMs": 2100,
+      "text": "A clean start."
+    },
+    {
+      "startMs": 1900,
+      "endMs": 4200,
+      "text": "This line begins early."
+    },
+    {
+      "startMs": 4300,
+      "endMs": 6000,
+      "text": "Ready for review."
+    }
+  ]
+}

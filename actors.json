@@ -1,0 +1,22 @@
+{
+  "reels": {
+    "actor": "wwhynot/reels-transcript-subtitle-check",
+    "capUSD": 0.01
+  },
+  "youtube": {
+    "actor": "wwhynot/youtube-comment-reply-tracker",
+    "capUSD": 0.01
+  },
+  "jobs": {
+    "actor": "wwhynot/career-site-jobs-monitor",
+    "capUSD": 1.26
+  },
+  "maps": {
+    "actor": "wwhynot/google-maps-contact-enrichment",
+    "capUSD": 0.04
+  },
+  "contacts": {
+    "actor": "wwhynot/public-website-contacts",
+    "capUSD": 0.03
+  }
+}
